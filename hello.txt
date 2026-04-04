@@ -1,0 +1,5 @@
+It helps track changes in code.
+Git allows collaboration between developers.
+It is widely used in software development.
+Git supports branching and merging.
+It helps manage project versions efficiently.
